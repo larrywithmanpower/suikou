@@ -40,7 +40,7 @@
     <div class="stage" aria-hidden="true">
       <figure class="phone"><img src="img/c1.jpg" alt="" width="600" height="978"></figure>
       <img class="bobo-hero" src="img/bobo/boboListening.webp" alt="" width="360" height="349">
-      <div class="say">「咖啡 65」</div>
+      <div class="say" id="say">「咖啡 65」</div>
     </div>
   </div>
 </header>
@@ -122,5 +122,9 @@
 </section>
 
 <footer class="foot">隨口系列｜<a href="https://larrywithmanpower.github.io/snapledger-privacy/">隱私權政策</a>・<a href="https://larrywithmanpower.github.io/snapledger-privacy/support.html">客服與支援</a></footer>
+<script>
+{const el=document.getElementById('say'),w=['「咖啡 65」','「午餐 120」','「美金 100」','「藍瓶咖啡 180」'];let i=0;
+el.addEventListener('animationiteration',()=>{i=(i+1)%w.length;el.textContent=w[i]})}
+</script>
 </body>
 </html>
