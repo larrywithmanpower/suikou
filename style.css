@@ -119,5 +119,5 @@ details p{margin:10px 0 0;color:var(--mute)}
 .peek{position:absolute;right:max(5vw,20px);top:28px;width:110px;animation:float 3.6s ease-in-out infinite}
 .f3 .peek,.f5 .peek{right:auto;left:max(5vw,20px)}
 .end-bobo{width:140px;margin:0 auto 10px;animation:float 3.2s ease-in-out infinite}
-@media (max-width:820px){.peek{width:76px;top:16px}.stage{width:min(250px,66vw)}.stage .phone{width:82%}.bobo-hero{width:40%;left:0}.say{left:0;bottom:42%}}
+@media (max-width:820px){.peek{width:76px;top:16px}.stage{width:min(250px,66vw)}.stage .phone{width:82%}.bobo-hero{width:40%;left:0}.say{left:-2%;bottom:30%;font-size:16px;padding:8px 14px}}
 @media (prefers-reduced-motion:reduce){.bobo-hero,.peek,.end-bobo{animation:none}.say,.done{animation:none;opacity:1}}
