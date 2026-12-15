@@ -22,6 +22,7 @@ h1 span,h2 span{color:var(--y)}
 .lead{font-size:clamp(17px,1.6vw,20px);opacity:.9;margin:22px 0 32px}
 .store{display:inline-flex;align-items:center;gap:12px;background:#000;color:#fff;text-decoration:none;padding:12px 26px 12px 20px;border-radius:16px;font-size:21px;font-weight:700;line-height:1.2;box-shadow:0 10px 30px rgba(0,0,0,.25)}
 .store small{display:block;font-size:12px;font-weight:400;opacity:.8}
+.hero .store{background:var(--y);color:var(--ink)}
 .store.light{background:#fff;color:var(--ink)}
 .note{font-size:14px;opacity:.7;margin-top:14px}
 .phone{margin:0;justify-self:center;width:min(420px,100%)}
