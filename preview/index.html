@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>隨口記帳：講一句話就記好的 AI 語音記帳 App｜隨口系列</title>
+<meta name="description" content="隨口記帳是 iPhone 語音記帳 App：講一句「咖啡 65」就記好，不用打字、不用選分類。支援 Siri、Apple Watch、電子發票掃描、多幣別，打開就知道今天還能花多少。免費下載。">
+<meta property="og:title" content="隨口記帳：講一句話就記好">
+<meta property="og:description" content="iPhone 語音記帳 App，講一句「咖啡 65」就記好，不用打字、不用選分類。">
+<meta property="og:image" content="https://larrywithmanpower.github.io/suikou/img/shot1.jpg">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#16683A">
+<link rel="icon" href="../img/icon.jpg">
+<link rel="preload" href="../fonts/noto-tc-sub.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="home.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"隨口記帳：AI 語音記帳本","operatingSystem":"iOS 17.0 以上","applicationCategory":"FinanceApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"TWD"},"url":"https://apps.apple.com/tw/app/id6790632518","description":"講一句「咖啡 65」就記好的 iPhone 語音記帳 App，支援 Siri、Apple Watch、電子發票掃描與多幣別。"}
+</script>
+</head>
+<body>
+
+<svg class="defs" width="0" height="0" aria-hidden="true">
+  <defs>
+    <!-- 啵啵泡泡鈕：DSSBubbleShape 原始路徑（140×132） -->
+    <path id="bubble" d="M72 6C107 6 132 30 132 62C132 93 107 118 72 118C63 118 55 116.5 48 113.5L26 124C22 126 18 122 20 118L28 100C16 90 10 77 10 62C10 30 37 6 72 6Z"/>
+    <linearGradient id="bubbleFill" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF8DA"/><stop offset="1" stop-color="#FFD873"/></linearGradient>
+    <symbol id="mic" viewBox="0 0 24 24"><path fill="currentColor" d="M12 15a3.5 3.5 0 0 0 3.5-3.5v-6a3.5 3.5 0 1 0-7 0v6A3.5 3.5 0 0 0 12 15Zm6-3.6a1 1 0 0 0-2 0 4 4 0 0 1-8 0 1 1 0 0 0-2 0 6 6 0 0 0 5 5.9V20H8.5a1 1 0 0 0 0 2h7a1 1 0 0 0 0-2H13v-2.7a6 6 0 0 0 5-5.9Z"/></symbol>
+    <symbol id="flame" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2s1 3.5-1.5 6.2C8.6 10.2 7 12 7 14.8 7 18.8 9.3 22 12 22s5-3.2 5-7.2c0-2.3-1-3.8-1.9-4.7.1 1.4-.4 2.6-1.4 3 .4-3.4-.9-7-1.7-11.1Z"/></symbol>
+    <symbol id="cycle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="M4 9a8 8 0 0 1 14-3l2 2M20 15a8 8 0 0 1-14 3l-2-2M20 4v4h-4M4 20v-4h4"/></symbol>
+    <symbol id="chev" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="check" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="checkc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="currentColor"/><path fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" d="m7 12.5 3.3 3.3L17 9"/></symbol>
+    <symbol id="dup" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" d="M8 8h11v13H8zM5 16H4V3h11v1"/></symbol>
+    <symbol id="x" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="torch" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M7 3h10v4l-3 4v10h-4V11L7 7zM7 7h10M3 3l18 18"/></symbol>
+    <symbol id="photo" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="M6 7h15v13H6zM3 4h15M3 4v13"/><circle cx="11" cy="12" r="1.6" fill="currentColor"/><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" d="m6 18 5-4 4 3 3-2 3 2"/></symbol>
+    <symbol id="viewf" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M3 8V4h4M17 4h4v4M21 16v4h-4M7 20H3v-4M8 9h8M8 12h8M8 15h5"/></symbol>
+    <symbol id="kb" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M2 6h20v12H2z"/><path stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M6 10h0M10 10h0M14 10h0M18 10h0M7 14h10"/></symbol>
+    <symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 2 .8 3.3.8 1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.6-1-2.5-4.1zM13.9 5c.7-.8 1.2-2 1-3.1-1 0-2.2.7-2.9 1.5-.6.7-1.2 1.9-1 3 1.1.1 2.2-.6 2.9-1.4z"/></symbol>
+  </defs>
+</svg>
+
+<header class="nav">
+  <div class="w">
+    <a class="logo" href="#top"><img src="../img/icon.jpg" alt="">隨口記帳</a>
+    <nav aria-label="主選單">
+      <a href="#modes">三種記法</a><a href="#budget">今天能花多少</a><a href="#invoice">電子發票</a><a href="#watch">Apple Watch</a><a href="#faq">常見問題</a>
+    </nav>
+    <a class="btn primary" href="https://apps.apple.com/tw/app/id6790632518" rel="noopener">免費下載</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- 首屏：跟 App 首頁同一塊森林綠看板 -->
+<section class="hero">
+  <div class="w split">
+    <div>
+      <span class="chip glass">語音記帳</span>
+      <h1 class="mt18"><span class="nw">講一句「咖啡 65」</span><br><span class="nw c">就記好了</span></h1>
+      <p class="lead">不用打字、不用選分類。說完就進帳本，5 秒內還能改；打開就知道今天還能花多少。</p>
+      <div class="ctas">
+        <a class="btn cream" href="https://apps.apple.com/tw/app/id6790632518" rel="noopener"><svg><use href="#apple"/></svg>在 App Store 免費下載</a>
+        <a class="btn glass" href="#modes">看看怎麼記</a>
+      </div>
+      <p class="fine">iPhone（iOS 17 以上）與 Apple Watch・下載免費</p>
+    </div>
+
+    <div class="stage play" aria-label="App 首頁示意：講「咖啡 65」後自動記成一筆">
+      <div class="pw">
+        <div class="phone">
+          <div class="island"></div>
+          <div class="sb"><span>9:41</span><i><b></b></i></div>
+          <div class="board">
+            <div class="toprow"><span class="date">12 月 12 日 星期六</span><span class="chip glass"><svg><use href="#flame"/></svg>連續 5 天</span></div>
+            <div class="hlabel">今天還可以花</div>
+            <div class="hamt num swap"><span class="a">NT$ 748</span><span class="b">NT$ 683</span></div>
+            <img class="bobo124" src="../img/app/boboWave.webp" alt="">
+            <div class="mpanel">
+              <div class="mrow"><span class="mchip">本月支出<svg><use href="#cycle"/></svg></span><span class="mamt num swap"><span class="a">NT$ 6,620</span><span class="b">NT$ 6,685</span></span></div>
+              <div class="mmeta"><span>預算 NT$ 25,000 · 還有 20 天</span><b class="num">26%</b></div>
+              <div class="bar"><i></i></div>
+            </div>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><small>今天花了</small><strong class="cx num swap"><span class="a">NT$ 180</span><span class="b">NT$ 245</span></strong></div>
+            <div class="kpi"><small>本月收入<svg width="11" height="11"><use href="#chev"/></svg></small><strong class="ci num">NT$ 47,070</strong></div>
+          </div>
+          <div class="latest">
+            <small>最近一筆</small>
+            <div class="lrow">
+              <div class="f1 swap">
+                <div class="in a"><img src="../img/app/catFood.webp" alt=""><div class="t"><b>餐飲・便當</b><span>剛剛・現金</span></div><span class="amt num">-120</span></div>
+                <div class="in b"><img src="../img/app/catDrink.webp" alt=""><div class="t"><b>餐飲・咖啡</b><span>剛剛・現金</span></div><span class="amt num">-65</span></div>
+              </div>
+              <span class="dup"><svg><use href="#dup"/></svg></span>
+            </div>
+          </div>
+          <div class="rec">
+            <span class="tip">試試說：「午餐 120」</span>
+            <div class="recbtns">
+              <span class="side"><i><img src="../img/app/boboManual.webp" alt=""></i><span>手動</span></span>
+              <span class="bub"><svg class="shape" viewBox="0 0 140 132"><use href="#bubble" fill="url(#bubbleFill)"/><use class="mi" href="#mic" x="49" y="34" width="46" height="46"/></svg><span>按一下講話</span></span>
+              <span class="side"><i><img src="../img/app/boboScan.webp" alt=""></i><span>發票・截圖</span></span>
+            </div>
+          </div>
+          <div class="tabbar">
+            <a class="on"><img src="../img/app/tabBoboHome.webp" alt="">首頁</a><a><img src="../img/app/tabBoboAnalytics.webp" alt="">分析</a><a><img src="../img/app/tabBoboTransactions.webp" alt="">明細</a><a><img src="../img/app/tabBoboSettings.webp" alt="">設定</a>
+          </div>
+          <div class="home-ind"></div>
+        </div>
+        <div class="float f-voice"><span class="mic"><svg><use href="#mic"/></svg></span><div><b>「咖啡 65」</b><div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div>
+        <img class="hero-bobo" src="../img/app/boboListening.webp" alt="">
+        <template id="sayList"><i data-n="65" data-img="catDrink">咖啡 65|餐飲・咖啡</i><i data-n="120" data-img="catFood">午餐 120|餐飲・午餐</i><i data-n="35" data-img="catTransport">捷運 35|交通・捷運</i><i data-n="320" data-img="catEntertainment">電影 320|娛樂・電影</i></template>
+        <div class="float f-done"><span class="ok"><svg><use href="#check"/></svg></span><div><small>已自動記帳</small><b>餐飲・咖啡<em class="num">−NT$65</em></b></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 三種記法：照 App 首頁下方記帳區的三顆鈕 -->
+<section id="modes">
+  <div class="w">
+    <h2>三種記法，怎麼方便怎麼記</h2>
+    <p class="lead">App 首頁下方就是這三顆鈕。最常用的是中間那顆，按一下講一句話。</p>
+    <div class="modes">
+      <div class="card mode">
+        <div class="ic"><span class="bub"><svg class="shape" viewBox="0 0 140 132"><use href="#bubble" fill="url(#bubbleFill)"/><use class="mi" href="#mic" x="49" y="34" width="46" height="46"/></svg></span></div>
+        <h3>按一下講話</h3>
+        <p>講「午餐 120」，金額、分類自動填好，不用選分類。</p>
+      </div>
+      <div class="card mode">
+        <div class="ic"><span class="side"><i><img src="../img/app/boboScan.webp" alt=""></i></span></div>
+        <h3>發票・截圖</h3>
+        <p>對著電子發票 QR Code 一掃就入帳；付款完成的截圖也能記。</p>
+      </div>
+      <div class="card mode">
+        <div class="ic"><span class="side"><i><img src="../img/app/boboManual.webp" alt=""></i></span></div>
+        <h3>手動</h3>
+        <p>不方便出聲的場合，照樣能用計算機鍵盤打字記。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 為什麼撐不過三天 -->
+<section class="pt0">
+  <div class="w split">
+    <div>
+      <h2>不是你不夠自律，<br>是記一筆太麻煩</h2>
+      <p class="lead">一般記帳 App 要點六下，隨口記帳只要講一句。少掉的那幾步，就是你能不能記滿一個月的差別。</p>
+      <ul class="checks">
+        <li><svg><use href="#checkc"/></svg><span><b>不用選分類。</b>說「咖啡 65」就知道是餐飲，改過一次下次自動放對。</span></li>
+        <li><svg><use href="#checkc"/></svg><span><b>多數在 iPhone 上直接辨識。</b>複雜的句子才會連線請 AI 幫忙。</span></li>
+      </ul>
+    </div>
+    <div class="card cmp">
+      <div class="row"><span>一般記帳 App</span><span class="chip mint">6 個步驟</span></div>
+      <div class="steps"><span>打開</span><span>點新增</span><span>打金額</span><span>選分類</span><span>選日期</span><span>存檔</span></div>
+      <div class="ours">
+        <div class="row"><span>隨口記帳</span><span>1 句話</span></div>
+        <span class="say">「午餐 120」</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 預算看板 -->
+<section id="budget" class="alt rev">
+  <div class="w split">
+    <div>
+      <span class="chip mint">預算看板</span>
+      <h2 class="mt16">打開就知道<br>今天還能花多少</h2>
+      <p class="lead">設好每月預算，首頁直接算出今天的額度。今天花少了，明天的額度就多一點。</p>
+      <div class="seg" role="tablist" aria-label="切換看板狀態">
+        <button role="tab" aria-selected="true" data-mood="ok">平常</button>
+        <button role="tab" aria-selected="false" data-mood="sweat">快超支</button>
+      </div>
+      <ul class="checks">
+        <li><svg><use href="#checkc"/></svg><span><b>連續記帳天數。</b>記滿幾天一眼看得到，比較撐得下去。</span></li>
+        <li><svg><use href="#checkc"/></svg><span><b>啵啵跟著你的花費換表情。</b>用到預算八成就開始冒汗。</span></li>
+      </ul>
+    </div>
+    <div class="stage">
+      <div class="pw" id="moodPhone">
+        <div class="phone">
+          <div class="island"></div>
+          <div class="sb"><span>9:41</span><i><b></b></i></div>
+          <div class="board">
+            <div class="toprow"><span class="date">12 月 12 日 星期六</span><span class="chip glass"><svg><use href="#flame"/></svg>連續 5 天</span></div>
+            <div class="hlabel">今天還可以花</div>
+            <div class="hamt num" data-ok="NT$ 748" data-sweat="NT$ 48">NT$ 748</div>
+            <img class="bobo124" src="../img/app/boboWave.webp" data-ok="../img/app/boboWave.webp" data-sweat="../img/bobo/boboSweat.webp" alt="">
+            <div class="mpanel">
+              <div class="mrow"><span class="mchip">本月支出<svg><use href="#cycle"/></svg></span><span class="mamt num" data-ok="NT$ 6,620" data-sweat="NT$ 20,620">NT$ 6,620</span></div>
+              <div class="mmeta"><span>預算 NT$ 25,000 · 還有 20 天</span><b class="num" data-ok="26%" data-sweat="82%">26%</b></div>
+              <div class="bar"><i data-ok="26%" data-sweat="82%"></i></div>
+            </div>
+          </div>
+          <div class="kpis">
+            <div class="kpi"><small>今天花了</small><strong class="cx num">NT$ 180</strong></div>
+            <div class="kpi"><small>本月收入<svg width="11" height="11"><use href="#chev"/></svg></small><strong class="ci num">NT$ 47,070</strong></div>
+          </div>
+          <div class="latest">
+            <small>最近一筆</small>
+            <div class="lrow"><div class="in"><img src="../img/app/catFood.webp" alt=""><div class="t"><b>餐飲・便當</b><span>剛剛・現金</span></div><span class="amt num">-120</span></div><span class="dup"><svg><use href="#dup"/></svg></span></div>
+          </div>
+          <div class="rec">
+            <span class="tip">試試說：「午餐 120」</span>
+            <div class="recbtns">
+              <span class="side"><i><img src="../img/app/boboManual.webp" alt=""></i><span>手動</span></span>
+              <span class="bub"><svg class="shape" viewBox="0 0 140 132"><use href="#bubble" fill="url(#bubbleFill)"/><use class="mi" href="#mic" x="49" y="34" width="46" height="46"/></svg><span>按一下講話</span></span>
+              <span class="side"><i><img src="../img/app/boboScan.webp" alt=""></i><span>發票・截圖</span></span>
+            </div>
+          </div>
+          <div class="tabbar">
+            <a class="on"><img src="../img/app/tabBoboHome.webp" alt="">首頁</a><a><img src="../img/app/tabBoboAnalytics.webp" alt="">分析</a><a><img src="../img/app/tabBoboTransactions.webp" alt="">明細</a><a><img src="../img/app/tabBoboSettings.webp" alt="">設定</a>
+          </div>
+          <div class="home-ind"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 電子發票：照 ReceiptScanView -->
+<section id="invoice">
+  <div class="w split">
+    <div>
+      <span class="chip mint">電子發票</span>
+      <h2 class="mt16">發票掃一下<br>自動入帳</h2>
+      <p class="lead">對著電子發票的 QR Code 一掃，金額、日期自動填好。堆在錢包裡的發票，不用再一張一張打。</p>
+      <ul class="checks">
+        <li><svg><use href="#checkc"/></svg><span><b>免費版就能用。</b>掃描電子發票不用升級。</span></li>
+        <li><svg><use href="#checkc"/></svg><span><b>付款截圖也能記。</b>訂單、付款完成的畫面選一張，自動讀出金額。</span></li>
+      </ul>
+    </div>
+    <div class="stage play">
+      <div class="pw">
+        <div class="phone scan">
+          <div class="cam"></div>
+          <div class="inv"><b class="fs14">電子發票證明聯</b><br>115年11-12月<br>AB-12345678<div class="qrs"><i></i><i></i></div></div>
+          <div class="island"></div>
+          <div class="sb"><span>9:41</span><i><b></b></i></div>
+          <div class="top"><b>發票・截圖</b><i><svg><use href="#x"/></svg></i><i><svg><use href="#torch"/></svg></i></div>
+          <div class="frame"><i></i><svg class="hit"><use href="#checkc"/></svg></div>
+          <div class="result"><img src="../img/app/catFood.webp" alt=""><div><small>已讀取電子發票</small><b>餐飲・便當</b></div><span class="amt num">−NT$ 120</span></div>
+          <div class="hints"><b>將發票放入框內自動掃描</b><span>購物、付款、轉帳的截圖也能記</span></div>
+          <div class="ctl">
+            <div class="pick"><svg class="s"><use href="#photo"/></svg>選一張截圖記帳</div>
+            <div class="noqr"><svg class="s"><use href="#viewf"/></svg>沒有 QR?拍照辨識整張發票</div>
+          </div>
+          <div class="hi-w home-ind"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Apple Watch：照 WatchHomeView -->
+<section class="alt" id="watch">
+  <div class="w split rev">
+    <div>
+      <span class="chip mint">Apple Watch・Siri</span>
+      <h2 class="mt16">抬手就記<br>不用掏手機</h2>
+      <p class="lead">手錶上按一下講一句，幾秒內出現在 iPhone。手機不在旁邊也能先錄起來，之後自動同步。</p>
+      <ul class="checks">
+        <li><svg><use href="#checkc"/></svg><span><b>錶面一點就開。</b>錶面也看得到今天還能花多少。</span></li>
+        <li><svg><use href="#checkc"/></svg><span><b>也能叫 Siri。</b>說「嘿 Siri，隨口記帳記一筆」，接著講「午餐 120」。</span></li>
+      </ul>
+    </div>
+    <div class="watches">
+      <div class="watch"><div class="wscr">
+        <div class="wt">隨口記帳<span>11:28</span></div>
+        <div class="wboard"><small>今天還可以花</small><b class="num">NT$ 642</b></div>
+        <div class="wbtns"><i><svg><use href="#mic"/></svg></i><i class="k"><svg><use href="#kb"/></svg></i></div>
+      </div></div>
+      <div class="watch"><div class="wscr">
+        <div class="wt">取消<span>11:28</span></div>
+        <div class="wlisten"><img src="../img/app/boboListening.webp" alt=""><small>我聽到</small><b>午餐一百二</b>
+          <div class="wave"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+      </div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 小功能 -->
+<section>
+  <div class="w">
+    <h2>小地方，也替你想好了</h2>
+    <div class="bento">
+      <div class="card s4">
+        <h3>預算快超支，馬上提醒</h3>
+        <p>每月總預算、單一分類都能設上限，用到你訂的比例（10%～100%）就推播。</p>
+        <div class="viz"><div class="noti"><img src="../img/icon.jpg" alt=""><div class="f1"><small>現在</small><b>預算提醒</b><p>「本月總預算」本月已用 82%（已花 NT$20,620／預算 NT$25,000）</p></div></div></div>
+      </div>
+      <div class="card s2">
+        <h3>出國也好記</h3>
+        <p>講「美金 100」，自動抓台銀當日匯率。</p>
+        <div class="viz"><span class="chip mint">USD 100</span><span class="chip mint">台銀當日匯率</span></div>
+      </div>
+      <div class="card s2">
+        <h3>越用越懂你</h3>
+        <p>改過一次分類，下次說同樣的東西就自動放對。</p>
+        <div class="viz"><div class="catrow"><img src="../img/app/catDrink.webp" alt="">手搖飲<em>-60</em></div></div>
+      </div>
+      <div class="card s2">
+        <h3>房租、訂閱自動記</h3>
+        <p>定期項目設一次，每期自動入帳。</p>
+        <div class="viz"><div class="catrow"><img src="../img/app/catHousing.webp" alt="">房租・每月 5 日</div></div>
+      </div>
+      <div class="card s2">
+        <h3>從別的 App 搬過來</h3>
+        <p>匯入其他記帳 App 匯出的 CSV 檔，舊帳不用重打。</p>
+        <div class="viz"><span class="btn soft">匯入 CSV</span></div>
+      </div>
+      <div class="card s3">
+        <h3>信用卡帳單補漏記<span class="pro">Pro</span></h3>
+        <p>帳單 PDF 或截圖丟進來，只補上漏記的，帳單內容不會上傳。</p>
+        <div class="viz"><span class="chip mint">帳單 12 筆</span><span class="chip cream">補上漏記 3 筆</span></div>
+      </div>
+      <div class="card s3">
+        <h3>多本帳分開記<span class="pro">Pro</span></h3>
+        <p>個人、家庭、公司各一本，講「家庭 午餐 120」直接記進那本。</p>
+        <div class="viz"><span class="chip cream">個人</span><span class="chip mint">家庭</span><span class="chip mint">公司</span></div>
+      </div>
+    </div>
+    <p class="note">畫面中的金額與筆數為示意資料。</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="pt0" id="faq">
+  <div class="w faq">
+    <div>
+      <h2>你可能想問</h2>
+      <a class="textlink" href="../qa/voice-accounting.html">語音記帳 App 怎麼選</a>
+    </div>
+    <div class="card qa">
+      <details open><summary>隨口記帳要錢嗎？</summary><p>下載免費，語音記帳、手動記帳、電子發票掃描都能免費用。信用卡帳單匯入、多帳本、照片主題、AI 財務體檢屬於 Pro 功能。</p></details>
+      <details><summary>講話記帳會不會把我的聲音或帳目傳到網路上？</summary><p>多數記帳在 iPhone 上直接辨識完成；只有遇到比較複雜的句子或沒有 QR Code 的紙本發票時，才會連線請 AI 協助辨識。信用卡帳單內容不會上傳。</p></details>
+      <details><summary>可以從其他記帳 App 搬過來嗎？</summary><p>可以，支援匯入其他記帳 App 匯出的 CSV 檔。</p></details>
+      <details><summary>適合什麼樣的人？</summary><p>試過很多記帳 App 都撐不過兩週的人、電子發票堆一堆懶得輸入的人、有 Apple Watch 想抬手就記的人，以及常買外幣商品的人。</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="pt0">
+  <div class="w">
+    <div class="endboard">
+      <div>
+        <h2>今天開始<br><span class="c">用講的記帳</span></h2>
+        <p>iPhone 與 Apple Watch・iOS 17 以上・下載免費</p>
+        <div class="ctas"><a class="btn cream" href="https://apps.apple.com/tw/app/id6790632518" rel="noopener"><svg><use href="#apple"/></svg>在 App Store 免費下載</a></div>
+      </div>
+      <img src="../img/app/boboCoin.webp" alt="">
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="w"><span class="fs15 logo"><img class="flogo" src="../img/icon.jpg" alt="">隨口記帳</span><span>隨口系列｜<a href="https://larrywithmanpower.github.io/snapledger-privacy/">隱私權政策</a>・<a href="https://larrywithmanpower.github.io/snapledger-privacy/support.html">客服與支援</a></span></div></footer>
+
+<script src="app.js" defer></script>
+</body>
+</html>
