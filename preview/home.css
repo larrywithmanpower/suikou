@@ -95,6 +95,7 @@ h3{font-size:18px;font-weight:800}
 .kpi{flex:1;background:var(--card);border-radius:22px;padding:14px 16px;box-shadow:var(--shadow)}
 .kpi small{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;color:var(--text2)}
 .kpi strong{display:block;font-size:24px;font-weight:800}
+.kpi strong.swap{display:grid}  /* 交替的兩個數字要疊在同一格，不能被上一行的 block 蓋掉 */
 .latest{padding:16px 16px 0}
 .latest>small{display:block;font-size:13px;font-weight:800;color:var(--text2);margin-bottom:6px}
 .lrow{display:flex;align-items:center;gap:6px;background:var(--card);border-radius:22px;padding:6px 8px 6px 14px;box-shadow:var(--shadow);position:relative}
@@ -280,6 +281,9 @@ footer .w{display:flex;justify-content:space-between;align-items:center}
   .nav nav{display:none}
   .nav .btn{margin-left:auto}
   .modes{grid-template-columns:1fr}
+  .mode{display:grid;grid-template-columns:auto 1fr;column-gap:18px;row-gap:4px;align-items:center;padding:20px}
+  .mode .ic{grid-row:span 2;height:auto}
+  .mode h3{align-self:end}.mode p{align-self:start}
   .bento{grid-template-columns:1fr 1fr}
   .s2,.s3,.s4{grid-column:span 2}
   .endboard{grid-template-columns:1fr}
