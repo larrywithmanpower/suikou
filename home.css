@@ -300,3 +300,11 @@ footer .w{display:flex;justify-content:space-between;align-items:center}
 .pt0{padding-top:0}.flogo{width:24px!important;height:24px!important;border-radius:6px!important}.home-ind.hi-w{background:#fff}
 .bar i{width:26%}
 footer a{text-decoration:underline}
+
+/* AI 助手連接（3.1.0）：深藍底，配合商店圖 */
+.ai{background:linear-gradient(160deg,#1E2463 0%,#3A44A8 100%);color:#fff}
+.ai h2 em{font-style:normal;color:#FFD54A}
+.ai .lead,.ai .checks span{color:rgba(255,255,255,.82)}
+.ai .checks b{color:#fff}
+.ai .checks svg{color:#FFD54A}
+.ai .promo{background:#2a3184;box-shadow:0 24px 60px rgba(0,0,0,.35)}
