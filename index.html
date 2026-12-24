@@ -133,7 +133,7 @@
       <div class="card mode">
         <div class="ic"><span class="side"><i><img src="img/app/boboScan.webp" alt=""></i></span></div>
         <h3>發票・截圖</h3>
-        <p>對著電子發票 QR Code 一掃就入帳；付款完成的截圖也能記。</p>
+        <p>對著電子發票 QR Code 一掃就入帳，金額、日期自動填好。</p>
       </div>
       <div class="card mode">
         <div class="ic"><span class="side"><i><img src="img/app/boboManual.webp" alt=""></i></span></div>
@@ -224,16 +224,34 @@
   </div>
 </section>
 
-<!-- 電子發票：照 ReceiptScanView -->
-<section id="invoice">
+<!-- 問一句查帳（3.0.0）：影片＝商店宣傳短片 v3（不含 AI 助手段落） -->
+<section id="ask">
   <div class="w split">
+    <div>
+      <span class="chip mint">查帳</span>
+      <h2 class="mt16">問一句<br>花多少馬上知道</h2>
+      <p class="lead">首頁點「本月支出」，或直接問「這個月花多少」，總結卡馬上跳出來，不用自己翻報表。</p>
+      <ul class="checks">
+        <li><svg><use href="#checkc"/></svg><span><b>重點一眼看完。</b>花了多少、跟上個月比、哪一類最該注意。</span></li>
+        <li><svg><use href="#checkc"/></svg><span><b>想細看再點。</b>預算、這週、各類別，一點就展開。</span></li>
+      </ul>
+    </div>
+    <div class="stage">
+      <video class="promo" src="img/video/promo-3.0.0.mp4" poster="img/video/promo-3.0.0-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="問一句「這個月花多少」，總結卡馬上跳出來"></video>
+    </div>
+  </div>
+</section>
+
+<!-- 電子發票：照 ReceiptScanView -->
+<section id="invoice" class="alt">
+  <div class="w split rev">
     <div>
       <span class="chip mint">電子發票</span>
       <h2 class="mt16">發票掃一下<br>自動入帳</h2>
       <p class="lead">對著電子發票的 QR Code 一掃，金額、日期自動填好。堆在錢包裡的發票，不用再一張一張打。</p>
       <ul class="checks">
         <li><svg><use href="#checkc"/></svg><span><b>免費版就能用。</b>掃描電子發票不用升級。</span></li>
-        <li><svg><use href="#checkc"/></svg><span><b>付款截圖也能記。</b>訂單、付款完成的畫面選一張，自動讀出金額。</span></li>
+        <li><svg><use href="#checkc"/></svg><span><b>沒有 QR Code 也行。</b>紙本發票拍一張，整張辨識。</span></li>
       </ul>
     </div>
     <div class="stage play">
@@ -259,8 +277,8 @@
 </section>
 
 <!-- Apple Watch：照 WatchHomeView -->
-<section class="alt" id="watch">
-  <div class="w split rev">
+<section id="watch">
+  <div class="w split">
     <div>
       <span class="chip mint">Apple Watch・Siri</span>
       <h2 class="mt16">抬手就記<br>不用掏手機</h2>
@@ -268,6 +286,7 @@
       <ul class="checks">
         <li><svg><use href="#checkc"/></svg><span><b>錶面一點就開。</b>錶面也看得到今天還能花多少。</span></li>
         <li><svg><use href="#checkc"/></svg><span><b>也能叫 Siri。</b>說「嘿 Siri，隨口記帳記一筆」，接著講「午餐 120」。</span></li>
+        <li><svg><use href="#checkc"/></svg><span><b>問花費也不用開 App。</b>問 Siri「這個月花多少」，或從控制中心、桌面小工具、手錶直接看。</span></li>
       </ul>
     </div>
     <div class="watches">
@@ -286,7 +305,7 @@
 </section>
 
 <!-- 小功能 -->
-<section>
+<section class="alt">
   <div class="w">
     <h2>小地方，也替你想好了</h2>
     <div class="bento">
