@@ -94,7 +94,7 @@ h3{font-size:18px;font-weight:800}
 .kpis{display:flex;gap:12px;padding:16px 16px 0}
 .kpi{flex:1;background:var(--card);border-radius:22px;padding:14px 14px;box-shadow:var(--shadow)}
 .kpi small{display:flex;justify-content:space-between;align-items:center;font-size:13px;font-weight:700;color:var(--text2)}
-.kpi strong{display:block;font-size:22px;font-weight:800;white-space:nowrap;letter-spacing:-.01em}  /* iPhone 的圓體字比較寬，24px 會把 NT$ 47,070 擠成兩行 */
+.kpi strong{display:block;font-size:22px;font-weight:800;white-space:nowrap;letter-spacing:-.01em}  /* iPhone 的圓體字比較寬，24px 會把 NT$ 52,000 擠成兩行 */
 .kpi strong.swap{display:grid}  /* 交替的兩個數字要疊在同一格，不能被上一行的 block 蓋掉 */
 .latest{padding:16px 16px 0}
 .latest>small{display:block;font-size:13px;font-weight:800;color:var(--text2);margin-bottom:6px}

@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>隨口記帳：講一句話就記好的 AI 語音記帳 App｜隨口系列</title>
+<title>隨口記帳：講話就能記帳的 iPhone 語音記帳 App，不用打字｜免費下載</title>
 <meta name="description" content="隨口記帳是 iPhone 語音記帳 App：講一句「咖啡 65」就記好，不用打字、不用選分類。支援 Siri、Apple Watch、電子發票掃描、多幣別，打開就知道今天還能花多少。免費下載。">
 <link rel="canonical" href="https://larrywithmanpower.github.io/suikou/">
 <meta property="og:title" content="隨口記帳｜記帳，比不記還輕鬆">
@@ -87,7 +87,7 @@
           </div>
           <div class="kpis">
             <div class="kpi"><small>今天花了</small><strong class="cx num swap"><span class="a">NT$ 180</span><span class="b">NT$ 245</span></strong></div>
-            <div class="kpi"><small>本月收入<svg width="11" height="11"><use href="#chev"/></svg></small><strong class="ci num">NT$ 47,070</strong></div>
+            <div class="kpi"><small>本月收入<svg width="11" height="11"><use href="#chev"/></svg></small><strong class="ci num">NT$ 52,000</strong></div>
           </div>
           <div class="latest">
             <small>最近一筆</small>
@@ -133,7 +133,7 @@
       <div class="card mode">
         <div class="ic"><span class="side"><i><img src="img/app/boboScan.webp" alt=""></i></span></div>
         <h3>發票・截圖</h3>
-        <p>對著電子發票 QR Code 一掃就入帳；付款完成的截圖也能記。</p>
+        <p>對著電子發票 QR Code 一掃就入帳，金額、日期自動填好。</p>
       </div>
       <div class="card mode">
         <div class="ic"><span class="side"><i><img src="img/app/boboManual.webp" alt=""></i></span></div>
@@ -200,7 +200,7 @@
           </div>
           <div class="kpis">
             <div class="kpi"><small>今天花了</small><strong class="cx num">NT$ 180</strong></div>
-            <div class="kpi"><small>本月收入<svg width="11" height="11"><use href="#chev"/></svg></small><strong class="ci num">NT$ 47,070</strong></div>
+            <div class="kpi"><small>本月收入<svg width="11" height="11"><use href="#chev"/></svg></small><strong class="ci num">NT$ 52,000</strong></div>
           </div>
           <div class="latest">
             <small>最近一筆</small>
@@ -224,16 +224,53 @@
   </div>
 </section>
 
-<!-- 電子發票：照 ReceiptScanView -->
-<section id="invoice">
+<!-- 問一句查帳 -->
+<section id="ask">
   <div class="w split">
+    <div>
+      <span class="chip mint">查帳</span>
+      <h2 class="mt16">問一句<br>花多少馬上知道</h2>
+      <p class="lead">首頁點「本月支出」，或直接問「這個月花多少」，總結卡馬上跳出來，不用自己翻報表。</p>
+      <ul class="checks">
+        <li><svg><use href="#checkc"/></svg><span><b>重點一眼看完。</b>花了多少、跟上個月比、哪一類最該注意。</span></li>
+        <li><svg><use href="#checkc"/></svg><span><b>想細看再點。</b>預算、這週、各類別，一點就展開。</span></li>
+      </ul>
+    </div>
+    <div class="stage">
+      <video class="promo" src="img/video/promo-3.0.0.mp4" poster="img/video/promo-3.0.0-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="問一句「這個月花多少」，總結卡馬上跳出來"></video>
+    </div>
+  </div>
+</section>
+
+<!-- AI 助手連接（3.1.0） -->
+<section id="ai" class="ai">
+  <div class="w split rev">
+    <div>
+      <span class="chip glass">AI 助手・Pro</span>
+      <h2 class="mt16">連上你的 AI 助手<br><em>一句話做出分析圖表</em></h2>
+      <p class="lead">這個月錢花去哪、跟上個月比，叫它畫給你看，也能順手幫你記帳。</p>
+      <ul class="checks">
+        <li><svg><use href="#checkc"/></svg><span><b>開口就有圖表。</b>在你的 AI 助手裡說「幫我畫這個月各類別的花費圖表」，馬上畫好。</span></li>
+        <li><svg><use href="#checkc"/></svg><span><b>聊著聊著順手記。</b>跟它說「午餐 120」，一樣記進隨口記帳。</span></li>
+        <li><svg><use href="#checkc"/></svg><span><b>要不要連，你決定。</b>預設關閉，自己打開才同步帳目，隨時關掉伺服器副本就刪除。</span></li>
+      </ul>
+    </div>
+    <div class="stage">
+      <video class="promo" src="img/video/promo-3.1.0.mp4" poster="img/video/promo-3.1.0-poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="在 AI 助手裡說一句，就畫出本月各類別支出圖表"></video>
+    </div>
+  </div>
+</section>
+
+<!-- 電子發票：照 ReceiptScanView -->
+<section id="invoice" class="alt">
+  <div class="w split rev">
     <div>
       <span class="chip mint">電子發票</span>
       <h2 class="mt16">發票掃一下<br>自動入帳</h2>
       <p class="lead">對著電子發票的 QR Code 一掃，金額、日期自動填好。堆在錢包裡的發票，不用再一張一張打。</p>
       <ul class="checks">
         <li><svg><use href="#checkc"/></svg><span><b>免費版就能用。</b>掃描電子發票不用升級。</span></li>
-        <li><svg><use href="#checkc"/></svg><span><b>付款截圖也能記。</b>訂單、付款完成的畫面選一張，自動讀出金額。</span></li>
+        <li><svg><use href="#checkc"/></svg><span><b>沒有 QR Code 也行。</b>紙本發票拍一張，整張辨識。</span></li>
       </ul>
     </div>
     <div class="stage play">
@@ -259,8 +296,8 @@
 </section>
 
 <!-- Apple Watch：照 WatchHomeView -->
-<section class="alt" id="watch">
-  <div class="w split rev">
+<section id="watch">
+  <div class="w split">
     <div>
       <span class="chip mint">Apple Watch・Siri</span>
       <h2 class="mt16">抬手就記<br>不用掏手機</h2>
@@ -268,6 +305,7 @@
       <ul class="checks">
         <li><svg><use href="#checkc"/></svg><span><b>錶面一點就開。</b>錶面也看得到今天還能花多少。</span></li>
         <li><svg><use href="#checkc"/></svg><span><b>也能叫 Siri。</b>說「嘿 Siri，隨口記帳記一筆」，接著講「午餐 120」。</span></li>
+        <li><svg><use href="#checkc"/></svg><span><b>問花費也不用開 App。</b>問 Siri「這個月花多少」，或從控制中心、桌面小工具、手錶直接看。</span></li>
       </ul>
     </div>
     <div class="watches">
@@ -286,7 +324,7 @@
 </section>
 
 <!-- 小功能 -->
-<section>
+<section class="alt">
   <div class="w">
     <h2>小地方，也替你想好了</h2>
     <div class="bento">
@@ -338,11 +376,12 @@
       <img class="faq-bobo" src="img/app/boboListening.webp" alt="">
     </div>
     <div class="card qa">
-      <details open><summary>隨口記帳要錢嗎？</summary><p>下載免費，語音記帳、手動記帳、電子發票掃描都能免費用。信用卡帳單匯入、多帳本、照片主題、AI 財務體檢屬於 Pro 功能。</p></details>
+      <details open><summary>隨口記帳要錢嗎？</summary><p>下載免費，語音記帳、手動記帳、電子發票掃描都能免費用。信用卡帳單匯入、多帳本、照片主題、AI 財務體檢、連接你的 AI 助手屬於 Pro 功能。</p></details>
       <details><summary>講話記帳會不會把我的聲音或帳目傳到網路上？</summary><p>多數記帳在 iPhone 上直接辨識完成；只有遇到比較複雜的句子或沒有 QR Code 的紙本發票時，才會連線請 AI 協助辨識。信用卡帳單內容不會上傳。</p></details>
+      <details><summary>連接 AI 助手，帳目會被傳出去嗎？</summary><p>預設關閉，自己打開才同步帳目；隨時關掉，伺服器上的副本就刪除。</p></details>
       <details><summary>可以從其他記帳 App 搬過來嗎？</summary><p>可以，支援匯入其他記帳 App 匯出的 CSV 檔。</p></details>
       <details><summary>要註冊帳號嗎？</summary><p>不用。下載打開就能記，App 不建立帳號，也不蒐集可以認出你是誰的資料。</p></details>
-      <details><summary>我的帳目存在哪裡？</summary><p>存在你的 iPhone 裡。Pro 的雲端備份會存到你自己的 Google Drive 專屬資料夾，App 只能碰它自己建立的檔案，開發者也看不到。</p></details>
+      <details><summary>我的帳目存在哪裡？</summary><p>存在你的 iPhone 裡。Pro 的雲端備份會存到你自己的 Google Drive 專屬資料夾，App 只能碰它自己建立的檔案，開發者也看不到。只有你自己打開「連接 AI 助手」時，才會另外放一份到我們的伺服器給你的助手查。</p></details>
       <details><summary>可以跟家人一起記同一本帳嗎？</summary><p>可以，Pro 的共享帳本最多邀請 3 位一起記。資料透過 Apple iCloud 同步，不經過我們的伺服器；你的其他帳本和設定不會被看到。</p></details>
       <details><summary>講錯或聽錯了怎麼辦？</summary><p>每筆記好後 5 秒內可以直接修改或復原。你改過一次分類，下次講到同樣的東西就會自動放對。</p></details>
       <details><summary>適合什麼樣的人？</summary><p>試過很多記帳 App 都撐不過兩週的人、電子發票堆一堆懶得輸入的人、有 Apple Watch 想抬手就記的人，以及常買外幣商品的人。</p></details>

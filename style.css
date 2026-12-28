@@ -135,12 +135,8 @@ details p{margin:10px 0 0;color:var(--mute)}
 .more{margin-top:36px;padding-top:20px;border-top:1px solid #e5e5e0;display:flex;flex-direction:column;gap:10px}
 .more a{color:var(--g);font-weight:700;text-decoration:none}
 
-/* 大螢幕：文章頁等比放大 */
-@media (min-width:1700px){html{zoom:1.15}}
-@media (min-width:2000px){html{zoom:1.3}}
-@media (min-width:2400px){html{zoom:1.5}}
-
 /* 文章裡啵啵說的話、手機畫面圖 */
+.article li{margin-bottom:6px}
 .bobo-say{display:flex;align-items:center;gap:16px;margin:24px 0}
 .bobo-say img{width:96px;height:96px;object-fit:contain;flex:none}
 .bobo-say p{margin:0;background:#fff;border-radius:18px;padding:14px 18px;font-weight:700}
